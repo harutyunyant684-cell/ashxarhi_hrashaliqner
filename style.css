@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#Body{
+}
+#Menu{
+    display: flex;
+    background-color: rgb(34, 34, 58);
+    color: rgb(250, 250, 247);
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+}
+a{
+    padding: 10px;
+}
+#Menuh2{
+    padding-left:40px ;
+}
+.img1{
+    height: 290%;
+    width: 102%;
+}
+#BottomMenu{
+    height: 70vh;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    align-items: center;
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+    background-image: url("Petra.jpg")
+}
+.b1{
+    background-color: orange;
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+}
+#flex{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.div10{
+    border: none;
+    border-radius: 20px;
+    box-shadow: 2px 2px 12px rgb(185, 177, 177);
+    height: 50vh;
+    width: 20vw;
+    text-align: center;
+    color: aliceblue;
+    padding-top: 50px;
+    padding-bottom: 30px;
+
+}
+.div1{
+    background-image: url("տ.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+    height: 50vh;
+    width: 20vw;
+}
+.div2{
+    background-image: url("չինական.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+    height: 50vh;
+    width: 20vw;
+}
+.div3{
+    background-image: url("կոլ.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+    height: 50vh;
+    width: 20vw;
+}
+.div4{
+    background-image: url("թաջ.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+    height: 50vh;
+    width: 20vw;
+}
+.div5{
+    background-image: url("բ.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+    height: 50vh;
+    width: 20vw;
+}
+.div6{
+    background-image: url("մա.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+    height: 50vh;
+    width: 20vw;
+}
+.div7{
+    background-image: url("պ.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+    height: 50vh;
+    width: 20vw;
+}
+.div8{
+    background-image: url("չի.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+    height: 50vh;
+    width: 20vw;
+}
+.div10 a{
+    background-color: orange;
+    border-radius: 10px;
+    border: none;
+    margin-top:30px;
+}
+.div10 h1{
+    margin-bottom: 30px;
+}
+#flex{
+    padding: 10px;
+}
+#button{
+    background-color:  rgb(4, 4, 51);
+}
+.buttonh1{
+    color: aliceblue;
+}
+a{
+    text-decoration: none;
+    color: aliceblue;
+}
