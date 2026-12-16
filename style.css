@@ -146,3 +146,19 @@ a{
     text-decoration: none;
     color: aliceblue;
 }
+@media screen and (max-width:1000px){
+    #flex{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.div10{
+    width: 90vw;
+}
+.div10 h1{
+    font-size: 50px;
+}
+}
